@@ -7,7 +7,7 @@ Personal website and portfolio for Jess Bellissimo (jessbellissimo.com / jbellis
 
 **Focus:** Building efficiencies for citizens and businesses
 - Geographic scope: Huntington, NY → NYC → New York State → US
-- Current brand: "GreenLights Civic Tech"
+- Current positioning: "Executive Operator" (job search for operator roles at AI companies)
 
 ## Projects
 
@@ -15,14 +15,11 @@ Personal website and portfolio for Jess Bellissimo (jessbellissimo.com / jbellis
 **URL:** https://github.com/JBellissimo/greenlight-nyc-v2/blob/main/findings.md
 **Status:** Published analysis (Nov 2026). Cite only numbers that appear in findings.md.
 
-### 2. Beacon Pulse - Block-by-Block Transparency
-**URL:** https://beacon-pulse-nyc-tra-74m4.bolt.host
-**Status:** Bolt.new prototype
-
 ### Retired (do not link from the site)
 - GreenLight NYC v1 Bolt site and GreenLights portfolio Bolt site: claims superseded by v2
 - Congressional scorecard: repo private, dashboard taken down
 - AI CEO Advisor: never shipped; do not describe as current
+- Beacon Pulse Bolt prototype: claims unverified
 
 ## Site Structure & Goals
 
