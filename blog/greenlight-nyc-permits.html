@@ -4,6 +4,12 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="chrome=1">
     <title>GreenLight NYC: Lessons from Building a Permit Transparency Tool | Jess Bellissimo</title>
+    <meta name="description" content="How a January 2026 permit prototype led to a rebuilt, public analysis of NYC permit timelines.">
+    <meta property="og:title" content="GreenLight NYC: Lessons from Building a Permit Transparency Tool | Jess Bellissimo">
+    <meta property="og:description" content="How a January 2026 permit prototype led to a rebuilt, public analysis of NYC permit timelines.">
+    <meta property="og:url" content="https://www.jessbellissimo.com/blog/greenlight-nyc-permits.html">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
 
     <link rel="stylesheet" href="/stylesheets/styles.css">
     <link rel="stylesheet" href="/stylesheets/pygment_trac.css">
@@ -219,14 +225,13 @@
         <h1><a href="/" style="color: #222; text-decoration: none;">Jess Bellissimo</a></h1>
         <div class="site-nav">
           <a href="/">Home</a>
-          <a href="/projects.html">Projects</a>
-          <a href="/blog/" class="active">Writing</a>
+          <a href="/projects.html">Work</a>
           <a href="/about.html">About</a>
         </div>
       </header>
 
       <section>
-        <a href="/projects.html" class="back-link">← Back to Projects</a>
+        <a href="/projects.html" class="back-link">← Back to Work</a>
 
         <div class="post-header">
           <div class="post-meta">
@@ -244,7 +249,7 @@
         <div class="tools-list">
           <p><strong>Status:</strong> Prototype retired. Superseded by the November 2026 analysis.</p>
           <p><strong>Built:</strong> January 2026 — 2-4 working sessions over 1-2 days, then iterations</p>
-          <p><strong>Tools:</strong> Gemini Pro, Claude Pro, Claude Code (VS Studio), Bolt.new</p>
+          <p><strong>Tools:</strong> Gemini Pro, Claude Pro, Claude Code (VS Code), Bolt.new</p>
         </div>
 
         <div class="post-content">
@@ -254,8 +259,6 @@
           <p>There's significant value trapped in government processes. In a perfect world, we'd have AI-assisted reviews for every permit type, available 24/7. Humans stay in the loop—lending domain expertise, identifying where intervention is needed, coding their knowledge into systems.</p>
 
           <p><strong>The specific opportunity:</strong> NYC business permit approvals, specifically <a href="https://www1.nyc.gov/site/buildings/industry/alterations.page" target="_blank">ALT-2 permits</a> (Interior Alterations for commercial spaces—cafes, offices, salons). These are the most frequently filed permit type in NYC.</p>
-
-          <p><strong>The timing:</strong> Zohran Mamdani's tech-forward administration receptive to new approaches is in early days of governance. His <a href="https://www.nyc.gov/office-of-the-mayor/news/068-25/mayor-adams-executive-order-11-establishing-regulatory-review-task-force" target="_blank">Executive Order #11</a> called for reviewing all city regulations to reduce the "Friction Tax" on small businesses—creating an opening for innovation.</p>
 
           <div class="highlight-box">
             <p><strong>Initial assumption:</strong> Permit delays create a "wait tax" worth billions to business owners. While permits are pending: businesses pay rent on closed spaces, employees may be on payroll without revenue, and opportunity cost compounds daily (~$400/day in carry costs).</p>
@@ -299,7 +302,7 @@
           <p><strong>Tools progression:</strong></p>
           <ol>
             <li><strong>Claude chat</strong> - Data analysis, validation, strategy</li>
-            <li><strong>Claude Code in VS Studio</strong> - Building, file management, structure</li>
+            <li><strong>Claude Code in VS Code</strong> - Building, file management, structure</li>
             <li><strong>Bolt.new</strong> - Rapid front-end generation (first time using this tool)</li>
           </ol>
 
@@ -354,7 +357,7 @@
           <ul>
             <li><strong>Gemini voice mode:</strong> Excellent for rapid ideation, but context window degrades over multi-day conversations. Start fresh periodically.</li>
             <li><strong>Voice workflow quirk:</strong> Switching between typing (for transcription) and clicking mic (for voice response) works, but feels clunky. Need focused environment—not while driving.</li>
-            <li><strong>Claude vs Claude Code:</strong> Chat interface good for analysis/strategy, Code in VS Studio for actual building.</li>
+            <li><strong>Claude vs Claude Code:</strong> Chat interface good for analysis/strategy, Code in VS Code for actual building.</li>
             <li><strong>Bolt.new:</strong> Powerful for non-technical builders. First time using it, produced working front-end immediately. Lower barrier to prototyping than expected. Burns through monthly allocation fast.</li>
             <li><strong>Tool chain that worked:</strong> Gemini (ideation) → Claude (validation) → Claude Code (structure) → Bolt (execution)</li>
           </ul>
@@ -486,7 +489,7 @@
           <div class="tools-list">
             <p><strong>Built:</strong> January 2026</p>
             <p><strong>Timeline:</strong> 2-4 sessions over 1-2 days + iterations</p>
-            <p><strong>Tools:</strong> Gemini Pro ($20/mo), Claude Pro ($20/mo), Claude Code (VS Studio), Bolt.new ($20/mo)</p>
+            <p><strong>Tools:</strong> Gemini Pro ($20/mo), Claude Pro ($20/mo), Claude Code (VS Code), Bolt.new ($20/mo)</p>
             <p><strong>Status:</strong> Prototype retired. See the update at the top of this post.</p>
           </div>
 
@@ -500,17 +503,13 @@
         <div class="page-footer">
           <div class="footer-nav">
             <a href="/">Home</a>
-            <a href="/projects.html">Projects</a>
-            <a href="/blog/">Writing</a>
+            <a href="/projects.html">Work</a>
             <a href="/about.html">About</a>
           </div>
           <div class="footer-social">
             <a href="https://x.com/bellissimojt" target="_blank" rel="noopener">Twitter</a>
             <a href="https://www.linkedin.com/in/jessbellissimo/" target="_blank" rel="noopener">LinkedIn</a>
             <a href="mailto:jbellissimo@gmail.com">Email</a>
-          </div>
-          <div class="footer-credit">
-            <small>Hosted on GitHub Pages</small>
           </div>
         </div>
 

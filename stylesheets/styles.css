@@ -253,3 +253,14 @@ footer {
     color:#444;
   }
 }
+
+
+/* Readability and mobile header (Dec 2026) */
+body { font-size:16px; color:#333; font-weight:400; }
+@media screen and (max-width: 720px) {
+  header h1 { margin-bottom:4px; }
+  header h3 { margin:4px 0; }
+  header p { margin:0 0 6px; }
+  header hr { margin:10px 0; }
+  header p.view { display:inline-block; margin:0 16px 0 0; }
+}
